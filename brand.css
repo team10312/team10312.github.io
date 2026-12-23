@@ -375,7 +375,8 @@ nav.nav,.nav{
 .sponsor-logo{display:flex;align-items:center;justify-content:center;height:var(--logo-h);padding:18px 24px;}
 /* thin white outline so dark lettering stays readable on the navy background */
 .sponsor-logo img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff);}
-.sponsor-logo img.no-outline{filter:none;} /* lettering is already white */
+.sponsor-logo img.thin-outline{filter:drop-shadow(0.5px 0 0 #fff) drop-shadow(-0.5px 0 0 #fff) drop-shadow(0 0.5px 0 #fff) drop-shadow(0 -0.5px 0 #fff);}
+.sponsor-logo img.no-outline{filter:none;}
 .sponsor-logo.open{background:transparent;border:1px dashed rgba(255,255,255,0.22);font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);}
 .sponsor-feature{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;}
 .sponsor-story h4{font-size:24px;color:var(--white);margin-bottom:10px;}
